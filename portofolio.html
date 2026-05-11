@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Muh. Adriansyah S. R</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-soft: #e3f2fd; /* Biru sangat muda */
+            --accent-color: #90caf9; /* Biru pastel */
+            --text-dark: #455a64;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--primary-soft);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: var(--text-dark);
+            padding: 20px;
+        }
+
+        .card {
+            background: var(--white);
+            width: 100%;
+            max-width: 450px;
+            border-radius: 30px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+            overflow: hidden;
+            text-align: center;
+            padding-bottom: 40px;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .header-bg {
+            height: 120px;
+            background: linear-gradient(135deg, #bbdefb 0%, #e3f2fd 100%);
+        }
+
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 8px solid var(--white);
+            margin-top: -90px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .info h1 {
+            font-size: 1.5rem;
+            margin-top: 20px;
+            color: #1a237e;
+            letter-spacing: 1px;
+        }
+
+        .info p {
+            font-size: 1rem;
+            color: #78909c;
+            margin-bottom: 5px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--primary-soft);
+            color: #1976d2;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+
+        .details {
+            margin-top: 30px;
+            padding: 0 30px;
+        }
+
+        .detail-item {
+            background: #f8fbff;
+            padding: 15px;
+            border-radius: 15px;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .detail-item span:first-child {
+            font-weight: 600;
+            color: var(--accent-color);
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 0.8rem;
+            color: #b0bec5;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="header-bg"></div>
+        
+        <img src="https://images.squarespace-cdn.com/content/v1/5e1250266e749826f04179e4/1578438183057-WIG0S67R0Y6O9A4U0O5I/ke17ZwdGBToddI8pDm48kNiEM88mKZlcxKqXzgqufH17gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z4YTzHvnKhyp6Da-NYroOW3ZGjoBKy3azqku80C789l0s0XaMNjCqAzRibjnE_wBlkZ2axuMlPfqFLWy-3Tjp8nKScCHg1XFzYM7W53V26asA/image-adriansyah.jpeg" alt="Foto Muh. Adriansyah S. R" class="profile-img">
+
+        <div class="info">
+            <h1>MUH. ADRIANSYAH S. R</h1>
+            <p>Siswa Teknik Komputer & Jaringan</p>
+            <div class="badge">SMKN 10 MAKASSAR</div>
+        </div>
+
+        <div class="details">
+            <div class="detail-item">
+                <span>Kelas</span>
+                <span>X TKJ 2</span>
+            </div>
+            <div class="detail-item">
+                <span>Sekolah</span>
+                <span>SMKN 10 Makassar</span>
+            </div>
+            <div class="detail-item">
+                <span>Bidang</span>
+            </div>
+        </div>
+
+        <div class="footer">
+        </div>
+    </div>
+
+</body>
+</html>
